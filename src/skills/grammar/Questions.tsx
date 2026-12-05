@@ -14,8 +14,7 @@ import {
   MessageOutlined,
   QuestionCircleOutlined,
   SwapOutlined,
-  TagsOutlined,
-  BulbOutlined,
+  TagsOutlined
 } from "@ant-design/icons";
 
 const { Title, Text, Paragraph } = Typography;

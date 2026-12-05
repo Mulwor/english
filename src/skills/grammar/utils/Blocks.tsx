@@ -2,15 +2,10 @@
 import {
   Card,
   Typography,
-  Divider,
-  Row,
-  Col,
-  Alert,
-  Space,
-  Tooltip,
+  Space
 } from "antd";
 
-const { Title, Text, Paragraph } = Typography;
+const { Title, Text } = Typography;
 
 export const Example = ({ en, ru }: { en: string; ru: string }) => (
   <div

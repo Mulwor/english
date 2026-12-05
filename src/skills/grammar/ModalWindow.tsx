@@ -6,13 +6,11 @@ import {
   Row,
   Col,
   Alert,
-  Space,
-  Tooltip,
+  Space
 } from "antd";
 import {
   MessageOutlined,
   QuestionCircleOutlined,
-  SwapOutlined,
   TagsOutlined,
   BulbOutlined,
 } from "@ant-design/icons";
@@ -26,34 +24,6 @@ const scrollToSection = (id: string) => {
   });
 };
 
-// TOOLTIP TERMS
-const TooltipTerm = ({
-  term,
-  description,
-  color,
-}: {
-  term: string;
-  description: string;
-  color: string;
-}) => (
-  <Tooltip
-    title={description}
-    placement="top"
-    mouseEnterDelay={0.2}
-  >
-    <Text
-      strong
-      style={{
-        color,
-        cursor: "help",
-        borderBottom: `1px dashed ${color}`,
-        paddingBottom: 2,
-      }}
-    >
-      {term}
-    </Text>
-  </Tooltip>
-);
 
 // EXAMPLE
 const Example = ({

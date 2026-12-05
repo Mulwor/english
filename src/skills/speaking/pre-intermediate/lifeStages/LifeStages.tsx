@@ -2,35 +2,18 @@ import { Divider } from 'antd';
 import { BasicTable, CollapseWithAccordion, Pagination } from '../../../../components';
 import { columns } from '../../../../data/sample';
 import { lifeStagesVocab, lifeEventsVocab, keyVerbs } from './vocabulary';
-import { usePaginatedData } from '../../../../hooks/usePaginatedData';
-import { life_dialogs_01, life_dialogs_02, life_dialogs_03 } from './dialogs';
-import {
-  life_dialogs_01,
-  life_dialogs_02,
-  life_dialogs_03,
-} from './dialogs';
 
-export const LifeStages = () => {
+import { life_dialogs_01, life_dialogs_02, life_dialogs_03, } from './dialogs';
+import { usePaginatedData } from '../../../../hooks/usePaginatedData';
+
+export const Relationship = () => {
+
   const { data, currentPage, handlePageChange } = usePaginatedData(life_dialogs_01, [
     life_dialogs_01,
     life_dialogs_02,
     life_dialogs_03,
-    life_stages_01,
-    life_stages_02,
-    life_stages_03,
-    life_stages_04,
-    life_stages_05,
-    life_stages_06,
-    life_stages_07,
-    life_stages_08,
-    life_stages_09,
-    life_stages_10,
-    life_stages_11,
-    life_stages_12,
-    life_stages_13,
-    life_stages_14,
-    life_stages_15,
   ]);
+
 
   return (
     <>
