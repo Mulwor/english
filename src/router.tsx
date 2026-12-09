@@ -66,9 +66,9 @@ export const router = createBrowserRouter([
       {
         index: true,
         element: (
-          <>
+          <div>
             <Speaking />
-          </>
+          </div>
         ),
       },
     ],
