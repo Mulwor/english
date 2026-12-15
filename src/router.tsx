@@ -17,6 +17,7 @@ import {
   Holidays,
 } from './skills/speaking/elementary';
 import { Pronouns, Nouns } from './skills/grammar/basic';
+import { MainEnglish } from './skills/MainEnglish';
 import { Speaking } from './skills/speaking/Speaking';
 import {
   Animals,
@@ -67,13 +68,14 @@ export const router = createBrowserRouter([
         index: true,
         element: (
           <div>
-            <Speaking />
+            <MainEnglish />
           </div>
         ),
       },
     ],
   },
   {
+    id: 'beginner-and-elementary',
     path: 'beginner-and-elementary',
     element: <Layout />,
     children: [

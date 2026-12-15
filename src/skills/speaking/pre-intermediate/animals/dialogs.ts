@@ -2,7 +2,7 @@ export const animal_01 = [
   {
     key: '1',
     english: 'Look, Tom! The lions are sleeping. - Oh yes! - They are so big and beautiful.',
-    russian: 'Смотри, Том! Львы спят. - О да! - Они такие большие и красивые.',
+    russian: 'Смотри, Том! Львы спят (сейчас). - О да! - Они такие большие и красивые.',
   },
   {
     key: '2',
