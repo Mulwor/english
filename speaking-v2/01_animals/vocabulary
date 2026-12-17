@@ -4,81 +4,81 @@
 
 | Выучено | Word | Transcription | Translate |
 |:---:|---|---|---|
-| ✓ | Domestic animals | [/dəˈmestɪk ˈænɪməlz/] | Домашние животные |
-| [ ] | Wild animals | [/waɪld ˈænɪməlz/] | Дикие животные |
-| [ ] | Pet | [/pet/] | Питомец |
-| [ ] | Cat | [/kæt/] | Кошка |
-| [ ] | Dog | [/dɔːɡ/] | Собака |
-| [ ] | Cow | [/kaʊ/] | Корова |
-| [ ] | Horse | [/hɔːrs/] | Лошадь |
-| [ ] | Pig | [/pɪɡ/] | Свинья |
-| [ ] | Sheep | [/ʃiːp/] | Овца |
-| [ ] | Goat | [/ɡoʊt/] | Коза |
-| [ ] | Rabbit | [/ˈræbɪt/] | Кролик |
-| [ ] | Hamster | [/ˈhæmstər/] | Хомяк |
-| [ ] | Parrot | [/ˈpærət/] | Попугай |
-| [ ] | Goldfish | [/ˈɡoʊldfɪʃ/] | Золотая рыбка |
-| [ ] | Turtle | [/ˈtɜːrtəl/] | Черепаха |
-| [ ] | Donkey | [/ˈdɑːŋki/] | Осёл |
-| [ ] | Duck | [/dʌk/] | Утка |
-| [ ] | Chicken | [/ˈtʃɪkɪn/] | Курица |
-| [ ] | Goose | [/ɡuːs/] | Гусь |
-| [ ] | Turkey | [/ˈtɜːrki/] | Индюк |
-| [ ] | Rooster | [/ˈruːstər/] | Петух |
-| [ ] | Pigeon | [/ˈpɪdʒɪn/] | Голубь |
+| ✗ | Domestic animals | [/dəˈmestɪk ˈænɪməlz/] | Домашние животные |
+| ✗ | Wild animals | [/waɪld ˈænɪməlz/] | Дикие животные |
+| ✓ | Pet | [/pet/] | Питомец |
+| ✓ | Cat | [/kæt/] | Кошка |
+| ✓ | Dog | [/dɔːɡ/] | Собака |
+| ✓ | Cow | [/kaʊ/] | Корова |
+| ✓ | Horse | [/hɔːrs/] | Лошадь |
+| ✓ | Pig | [/pɪɡ/] | Свинья |
+| ✗ | Sheep | [/ʃiːp/] | Овца |
+| ✗ | Goat | [/ɡoʊt/] | Коза |
+| ✓ | Rabbit | [/ˈræbɪt/] | Кролик |
+| ✓ | Hamster | [/ˈhæmstər/] | Хомяк |
+| ✓ | Parrot | [/ˈpærət/] | Попугай |
+| ✗ | Goldfish | [/ˈɡoʊldfɪʃ/] | Золотая рыбка |
+| ✓ | Turtle | [/ˈtɜːrtəl/] | Черепаха |
+| ✓ | Donkey | [/ˈdɑːŋki/] | Осёл |
+| ✓ | Duck | [/dʌk/] | Утка |
+| ✓ | Chicken | [/ˈtʃɪkɪn/] | Курица |
+| ✓ | Goose | [/ɡuːs/] | Гусь |
+| ✗ | Turkey | [/ˈtɜːrki/] | Индюк |
+| ✗ | Rooster | [/ˈruːstər/] | Петух |
+| ✗ | Pigeon | [/ˈpɪdʒɪn/] | Голубь |
 
 ## Дикие животные (Wild animals)
 
 | Выучено | Word | Transcription | Translate |
 |:---:|---|---|---|
-| [ ] | Lion | [/ˈlaɪən/] | Лев |
-| [ ] | Tiger | [/ˈtaɪɡər/] | Тигр |
-| [ ] | Elephant | [/ˈelɪfənt/] | Слон |
-| [ ] | Giraffe | [/dʒəˈræf/] | Жираф |
-| [ ] | Zebra | [/ˈziːbrə/] | Зебра |
-| [ ] | Monkey | [/ˈmʌŋki/] | Обезьяна |
-| [ ] | Bear | [/ber/] | Медведь |
-| [ ] | Wolf | [/wʊlf/] | Волк |
-| [ ] | Fox | [/fɑːks/] | Лиса |
-| [ ] | Deer | [/dɪr/] | Олень |
-| [ ] | Kangaroo | [/ˌkæŋɡəˈruː/] | Кенгуру |
-| [ ] | Panda | [/ˈpændə/] | Панда |
-| [ ] | Koala | [/koʊˈɑːlə/] | Коала |
-| [ ] | Crocodile | [/ˈkrɑːkədaɪl/] | Крокодил |
-| [ ] | Alligator | [/ˈælɪɡeɪtər/] | Аллигатор |
-| [ ] | Snake | [/sneɪk/] | Змея |
-| [ ] | Cobra | [/ˈkoʊbrə/] | Кобра |
-| [ ] | Lizard | [/ˈlɪzərd/] | Ящерица |
-| [ ] | Eagle | [/ˈiːɡəl/] | Орёл |
-| [ ] | Owl | [/aʊl/] | Сова |
-| [ ] | Swan | [/swɑːn/] | Лебедь |
-| [ ] | Crow | [/kroʊ/] | Ворона |
-| [ ] | Penguin | [/ˈpeŋɡwɪn/] | Пингвин |
-| [ ] | Dolphin | [/ˈdɑːlfɪn/] | Дельфин |
-| [ ] | Whale | [/weɪl/] | Кит |
-| [ ] | Shark | [/ʃɑːrk/] | Акула |
-| [ ] | Seal | [/siːl/] | Тюлень |
-| [ ] | Octopus | [/ˈɑːktəpəs/] | Осьминог |
-| [ ] | Salmon | [/ˈsæmən/] | Лосось |
-| [ ] | Lobster | [/ˈlɑːbstər/] | Омар |
-| [ ] | Hippo | [/ˈhɪpoʊ/] | Бегемот |
-| [ ] | Rhino | [/ˈraɪnoʊ/] | Носорог |
-| [ ] | Camel | [/ˈkæməl/] | Верблюд |
-| [ ] | Squirrel | [/ˈskwɜːrəl/] | Белка |
-| [ ] | Hedgehog | [/ˈhedʒhɔːɡ/] | Ёж |
-| [ ] | Raccoon | [/ræˈkuːn/] | Енот |
-| [ ] | Bat | [/bæt/] | Летучая мышь |
-| [ ] | Frog | [/frɔːɡ/] | Лягушка |
-| [ ] | Butterfly | [/ˈbʌtərflaɪ/] | Бабочка |
-| [ ] | Spider | [/ˈspaɪdər/] | Паук |
-| [ ] | Ant | [/ænt/] | Муравей |
-| [ ] | Rat | [/ræt/] | Крыса |
-| [ ] | Snail | [/sneɪl/] | Улитка |
-| [ ] | Cricket | [/ˈkrɪkɪt/] | Сверчок |
-| [ ] | Gorilla | [/ɡəˈrɪlə/] | Горилла |
-| [ ] | Chimpanzee | [/ˌtʃɪmpænˈziː/] | Шимпанзе |
-| [ ] | Creature | [/ˈkriːtʃər/] | Существо, животное |
-| [ ] | Trap | [/træp/] | Ловушка; ловить в ловушку |
+| ✓ | Lion | [/ˈlaɪən/] | Лев |
+| ✓ | Tiger | [/ˈtaɪɡər/] | Тигр |
+| ✓ | Elephant | [/ˈelɪfənt/] | Слон |
+| ✓ | Giraffe | [/dʒəˈræf/] | Жираф |
+| ✓ | Zebra | [/ˈziːbrə/] | Зебра |
+| ✓ | Monkey | [/ˈmʌŋki/] | Обезьяна |
+| ✓ | Bear | [/ber/] | Медведь |
+| ✓ | Wolf | [/wʊlf/] | Волк |
+| ✓ | Fox | [/fɑːks/] | Лиса |
+| ✗ | Deer | [/dɪr/] | Олень |
+| ✓ | Kangaroo | [/ˌkæŋɡəˈruː/] | Кенгуру |
+| ✓ | Panda | [/ˈpændə/] | Панда |
+| ✓ | Koala | [/koʊˈɑːlə/] | Коала |
+| ✓ | Crocodile | [/ˈkrɑːkədaɪl/] | Крокодил |
+| ✓ | Alligator | [/ˈælɪɡeɪtər/] | Аллигатор |
+| ✓ | Snake | [/sneɪk/] | Змея |
+| ✓ | Cobra | [/ˈkoʊbrə/] | Кобра |
+| ✓ | Lizard | [/ˈlɪzərd/] | Ящерица |
+| ✗ | Eagle | [/ˈiːɡəl/] | Орёл |
+| ✓ | Owl | [/aʊl/] | Сова |
+| ✗ | Swan | [/swɑːn/] | Лебедь |
+| ✗ | Crow | [/kroʊ/] | Ворона |
+| ✓ | Penguin | [/ˈpeŋɡwɪn/] | Пингвин |
+| ✓ | Dolphin | [/ˈdɑːlfɪn/] | Дельфин |
+| ✗ | Whale | [/weɪl/] | Кит |
+| ✓ | Shark | [/ʃɑːrk/] | Акула |
+| ✗ | Seal | [/siːl/] | Тюлень |
+| ✗ | Octopus | [/ˈɑːktəpəs/] | Осьминог |
+| ✗ | Salmon | [/ˈsæmən/] | Лосось |
+| ✗ | Lobster | [/ˈlɑːbstər/] | Омар |
+| ✗ | Hippo | [/ˈhɪpoʊ/] | Бегемот |
+| ✗ | Rhino | [/ˈraɪnoʊ/] | Носорог |
+| ✓ | Camel | [/ˈkæməl/] | Верблюд |
+| ✗ | Squirrel | [/ˈskwɜːrəl/] | Белка |
+| ✗ | Hedgehog | [/ˈhedʒhɔːɡ/] | Ёж |
+| ✗ | Raccoon | [/ræˈkuːn/] | Енот |
+| ✓ | Bat | [/bæt/] | Летучая мышь |
+| ✓ | Frog | [/frɔːɡ/] | Лягушка |
+| ✓ | Butterfly | [/ˈbʌtərflaɪ/] | Бабочка |
+| ✓ | Spider | [/ˈspaɪdər/] | Паук |
+| ✓ | Ant | [/ænt/] | Муравей |
+| ✗ | Rat | [/ræt/] | Крыса |
+| ✗ | Snail | [/sneɪl/] | Улитка |
+| ✗ | Cricket | [/ˈkrɪkɪt/] | Сверчок |
+| ✓ | Gorilla | [/ɡəˈrɪlə/] | Горилла |
+| ✓ | Chimpanzee | [/ˌtʃɪmpænˈziː/] | Шимпанзе |
+| ✗ | Creature | [/ˈkriːtʃər/] | Существо, животное |
+| ✗ | Trap | [/træp/] | Ловушка; ловить в ловушку |
 
 ## Органы животных
 
