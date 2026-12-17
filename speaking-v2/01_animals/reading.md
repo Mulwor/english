@@ -81,13 +81,3 @@ Animals make our planet more beautiful and interesting. They are different in si
 A tiny ant, a beautiful butterfly, a strong elephant and a huge whale all have an important place in nature. We should understand that animals are not just objects for entertainment. They are living creatures that need food, water, protection and a safe home.
 
 Whether we have a pet at home or meet a wild animal in a national park, we should always treat animals with kindness and respect.
-
-## Questions
-1. What is the difference between domestic animals and wild animals?
-2. Why is taking care of a pet a big responsibility?
-3. Which animals can you find on a farm?
-4. What makes a camel suitable for living in the desert?
-5. Why are dolphins considered intelligent animals?
-6. How do animals protect themselves from danger?
-7. What are the main reasons why some wild animals are in danger?
-8. How can ordinary people help protect animals?
