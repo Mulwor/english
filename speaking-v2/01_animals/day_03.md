@@ -14,9 +14,7 @@
 | [ ] | Goat | [/ɡoʊt/] | Коза |
 | [ ] | Rabbit | [/ˈræbɪt/] | Кролик |
 | [ ] | Hamster | [/ˈhæmstər/] | Хомяк |
-| [ ] | Guinea pig | [/ˈɡɪni pɪɡ/] | Морская свинка |
 | [ ] | Parrot | [/ˈpærət/] | Попугай |
-| [ ] | Canary | [/kəˈneri/] | Канарейка |
 | [ ] | Goldfish | [/ˈɡoʊldfɪʃ/] | Золотая рыбка |
 | [ ] | Turtle | [/ˈtɜːrtəl/] | Черепаха |
 | [ ] | Donkey | [/ˈdɑːŋki/] | Осёл |
@@ -24,7 +22,6 @@
 | [ ] | Chicken | [/ˈtʃɪkɪn/] | Курица |
 | [ ] | Goose | [/ɡuːs/] | Гусь |
 | [ ] | Turkey | [/ˈtɜːrki/] | Индюк |
-| [ ] | Ferret | [/ˈferɪt/] | Хорёк |
 
 ## Дикие животные (Wild animals)
 
@@ -69,12 +66,10 @@
 | [ ] | Tail | [/teɪl/] | Хвост |
 | [ ] | Paws | [/pɔːz/] | Лапы |
 | [ ] | Claws | [/klɔːz/] | Когти |
-| [ ] | Whiskers | [/ˈwɪskərz/] | Усы (у животных) |
 | [ ] | Feathers | [/ˈfeðərz/] | Перья |
 | [ ] | Wings | [/wɪŋz/] | Крылья |
 | [ ] | Beak | [/biːk/] | Клюв |
 | [ ] | Horns | [/hɔːrnz/] | Рога |
-| [ ] | Hooves | [/huːvz/] | Копыта |
 | [ ] | Shell | [/ʃel/] | Панцирь, раковина |
 | [ ] | Scales | [/skeɪlz/] | Чешуя |
 
@@ -83,12 +78,8 @@
 | Выучено | Word | Transcription | Translate |
 |:---:|---|---|---|
 | [ ] | Friendly | [/ˈfrendli/] | Дружелюбный |
-| [ ] | Loyal | [/ˈlɔɪəl/] | Преданный |
 | [ ] | Intelligent | [/ɪnˈtelɪdʒənt/] | Умный |
 | [ ] | Playful | [/ˈpleɪfəl/] | Игривый |
-| [ ] | Adorable | [/əˈdɔːrəbəl/] | Очаровательный |
-| [ ] | Independent | [/ˌɪndɪˈpendənt/] | Независимый |
-| [ ] | Aggressive | [/əˈɡresɪv/] | Агрессивный |
 | [ ] | Shy | [/ʃaɪ/] | Застенчивый, пугливый |
 | [ ] | Curious | [/ˈkjʊriəs/] | Любопытный |
 | [ ] | Gentle | [/ˈdʒentəl/] | Ласковый, спокойный |
@@ -114,7 +105,6 @@
 | [ ] | Cute | [/kjuːt/] | Милый |
 | [ ] | Soft | [/sɔːft/] | Мягкий |
 | [ ] | Smooth | [/smuːð/] | Гладкий |
-| [ ] | Spotty | [/ˈspɑːti/] | Пятнистый |
 | [ ] | Striped | [/straɪpt/] | Полосатый |
 | [ ] | Thick fur | [/θɪk fɜːr/] | Густая шерсть |
 | [ ] | Sharp teeth | [/ʃɑːrp tiːθ/] | Острые зубы |
@@ -135,7 +125,6 @@
 | [ ] | Scratch | [/skrætʃ/] | Царапать |
 | [ ] | Bark | [/bɑːrk/] | Лаять |
 | [ ] | Meow | [/miˈaʊ/] | Мяукать |
-| [ ] | Growl | [/ɡraʊl/] | Ры吩чать |
 | [ ] | Roar | [/rɔːr/] | Реветь |
 | [ ] | Sleep | [/sliːp/] | Спать |
 | [ ] | Hide | [/haɪd/] | Прятаться |
@@ -146,7 +135,6 @@
 
 | Выучено | Word | Transcription | Translate |
 |:---:|---|---|---|
-| [ ] | Habitat | [/ˈhæbɪtæt/] | Среда обитания |
 | [ ] | Forest | [/ˈfɔːrɪst/] | Лес |
 | [ ] | Jungle | [/ˈdʒʌŋɡəl/] | Джунгли |
 | [ ] | Desert | [/ˈdezərt/] | Пустыня |
@@ -155,13 +143,9 @@
 | [ ] | River | [/ˈrɪvər/] | Река |
 | [ ] | Lake | [/leɪk/] | Озеро |
 | [ ] | Mountain | [/ˈmaʊntən/] | Гора |
-| [ ] | Grassland | [/ˈɡræslænd/] | Травянистая равнина |
-| [ ] | Arctic | [/ˈɑːrktɪk/] | Арктика |
 | [ ] | Cave | [/keɪv/] | Пещера |
 | [ ] | Nest | [/nest/] | Гнездо |
-| [ ] | Den | [/den/] | Логово |
 | [ ] | Live in | [/lɪv ɪn/] | Жить в |
-| [ ] | Natural environment | [/ˈnætʃərəl ɪnˈvaɪrənmənt/] | Естественная среда |
 
 ## Питание
 
@@ -179,11 +163,6 @@
 | [ ] | Seeds | [/siːdz/] | Семена |
 | [ ] | Feed | [/fiːd/] | Кормить |
 | [ ] | Feeding time | [/ˈfiːdɪŋ taɪm/] | Время кормления |
-| [ ] | Predator | [/ˈpredətər/] | Хищник |
-| [ ] | Prey | [/preɪ/] | Добыча |
-| [ ] | Herbivore | [/ˈhɜːrbɪvɔːr/] | Травоядное животное |
-| [ ] | Carnivore | [/ˈkɑːrnɪvɔːr/] | Плотоядное животное |
-| [ ] | Omnivore | [/ˈɑːmnɪvɔːr/] | Всеядное животное |
 
 ## Уход за питомцами
 
@@ -199,12 +178,10 @@
 | [ ] | Clean | [/kliːn/] | Чистить, убирать |
 | [ ] | Pet food | [/pet fuːd/] | Корм для животных |
 | [ ] | Bowl | [/boʊl/] | Миска |
-| [ ] | Leash | [/liːʃ/] | Поводок |
 | [ ] | Collar | [/ˈkɑːlər/] | Ошейник |
 | [ ] | Toy | [/tɔɪ/] | Игрушка |
 | [ ] | Cage | [/keɪdʒ/] | Клетка |
 | [ ] | Vet | [/vet/] | Ветеринар |
-| [ ] | Vet's appointment | [/vets əˈpɔɪntmənt/] | Приём у ветеринара |
 | [ ] | Healthy | [/ˈhelθi/] | Здоровый |
 | [ ] | Ill / sick | [/ɪl/ /sɪk/] | Больной |
 
@@ -212,21 +189,10 @@
 
 | Выучено | Word | Transcription | Translate |
 |:---:|---|---|---|
-| [ ] | Endangered species | [/ɪnˈdeɪndʒərd ˈspiːʃiːz/] | Исчезающие виды |
-| [ ] | Extinct | [/ɪkˈstɪŋkt/] | Вымерший |
 | [ ] | In danger | [/ɪn ˈdeɪndʒər/] | В опасности |
-| [ ] | Wildlife | [/ˈwaɪldlaɪf/] | Дикая природа |
 | [ ] | Protect animals | [/prəˈtekt ˈænɪməlz/] | Защищать животных |
 | [ ] | Save | [/seɪv/] | Спасать |
 | [ ] | Nature | [/ˈneɪtʃər/] | Природа |
 | [ ] | Pollution | [/pəˈluːʃən/] | Загрязнение |
-| [ ] | Climate change | [/ˈklaɪmət tʃeɪndʒ/] | Изменение климата |
-| [ ] | Global warming | [/ˌɡloʊbəl ˈwɔːrmɪŋ/] | Глобальное потепление |
-| [ ] | Deforestation | [/diːˌfɔːrɪˈsteɪʃən/] | Вырубка лесов |
 | [ ] | Hunting | [/ˈhʌntɪŋ/] | Охота |
-| [ ] | Illegal trade | [/ɪˈliːɡəl treɪd/] | Незаконная торговля |
-| [ ] | Lose their habitat | [/luːz ðer ˈhæbɪtæt/] | Терять среду обитания |
-| [ ] | Nature reserve | [/ˈneɪtʃər rɪˈzɜːrv/] | Заповедник |
 | [ ] | National park | [/ˈnæʃənəl pɑːrk/] | Национальный парк |
-| [ ] | Conservation | [/ˌkɑːnsərˈveɪʃən/] | Охрана природы |
-| [ ] | Raise awareness | [/reɪz əˈwernəs/] | Повышать осведомлённость |
