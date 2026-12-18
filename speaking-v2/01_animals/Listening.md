@@ -11,7 +11,11 @@ Day_02
 - insects - насекомые;
 - make a lot of noise - делают много шума;
 
-2. [Podcast - for english](https://www.youtube.com/watch?v=-tI3cGvS_0c)
+2. [Podcast (A1 - A2)](https://www.youtube.com/watch?v=-tI3cGvS_0c)
 
 Слова:
 - affectionate - нежный, ласковый
+
+3. [Podcast (A2 - B1)](https://www.youtube.com/watch?v=fzFbbZn9Vto)
+
+4. 
